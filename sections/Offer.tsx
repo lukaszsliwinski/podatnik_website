@@ -27,7 +27,7 @@ const offers: IOfferItem[] = [
     items: ['PIT-36', 'PIT-37', 'PIT-38', 'PIT-39']
   },
   {
-    header: 'Sporządzanie rocznych rozliczeń przychodów zagranicznych w Polsce',
+    header: 'Sporządzanie rocznych rozliczeń dochodów zagranicznych polskim rezydentom podatkowym uzyskiwancyh w krajach',
     items: ['Niemcy', 'Holandia']
   },
   {
