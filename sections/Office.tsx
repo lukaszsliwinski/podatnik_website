@@ -15,7 +15,6 @@ const images = [
 export default function Office() {
   const [activePhotoIdx, setActivePhotoIdx] = useState<number>(images.length - 1);
 
-  // motion variants
   const textVariants = {
     hidden: { opacity: 0, x: 150 },
     visible: {
@@ -36,7 +35,7 @@ export default function Office() {
 
   return (
     <section className="flex flex-col justify-center items-center" id="office">
-      {/* Children inherit the hidden/visible state, so text and gallery animate together */}
+      {/* Children inherit the animation state, so text and gallery appear together */}
       <motion.div
         className="lg:max-w-4xl mt-26 mb-16 md:mb-24"
         initial="hidden"
@@ -48,12 +47,13 @@ export default function Office() {
           <p className="text-justify font-light">
             Oferuję kompleksową obsługę księgową dla firm z&nbsp;różnych branż. Prowadzę <span className="font-semibold">księgi rachunkowe, podatkową księgę przychodów i&nbsp;rozchodów, ryczałt od przychodów ewidencjonowanych</span>, a&nbsp;także pełną <span className="font-semibold">obsługę kadr i&nbsp;płac</span> oraz <span className="font-semibold">rozliczeń podatkowych i&nbsp;ZUS</span> — wszystko w&nbsp;pełnej zgodności z&nbsp;obowiązującymi przepisami.
             <br /><br />
-            W codziennej pracy stawiam na <span className="font-semibold">indywidualne podejście, terminowość i&nbsp;rzetelność</span>. Dbam o <span className="font-semibold">skrupulatność, poufność danych i&nbsp;przejrzystą komunikację</span> — zawiłe przepisy przekładam na proste i&nbsp;praktyczne rozwiązania, tak aby ułatwiać przedsiębiorcom pewne i&nbsp;świadome prowadzenie biznesu.
+            W codziennej pracy stawiam na <span className="font-semibold">indywidualne podejście, terminowość i&nbsp;rzetelność</span>. Dbam o <span className="font-semibold">skrupulatność, poufność danych i&nbsp;przejrzystą komunikację</span> — zawiłe przepisy przekładam na proste i&nbsp;praktyczne rozwiązania tak, aby ułatwiać przedsiębiorcom pewne i&nbsp;świadome prowadzenie biznesu.
             <br /><br />
             Obsługuję firmy m.in. z&nbsp;branży: <span className="font-semibold">budowlanej, samochodowej, medycznej, paramedycznej, IT, architektonicznej, projektowej, handlowej, finansowej, ubezpieczeniowej, sportowej, beauty oraz motoryzacyjnej.</span>
             <br /><br />
           </p>
         </motion.div>
+        {/* Gallery: the hovered photo expands, the others shrink to narrow strips */}
         <motion.div
           className="flex col-span-3 max-w-4xl w-full overflow-hidden mx-auto sm:my-0 rounded-sm mb-8"
           onMouseLeave={() => setActivePhotoIdx(activePhotoIdx)}

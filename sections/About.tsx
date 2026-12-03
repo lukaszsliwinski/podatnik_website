@@ -12,7 +12,6 @@ import Header from '@/components/Header';
 export default function About() {
   const years = new Date().getFullYear() - 2010;
 
-  // motion variants
   const textVariants = {
     hidden: { opacity: 0, x: -150 },
     visible: {
@@ -42,7 +41,7 @@ export default function About() {
 
   return (
     <section className="flex flex-col justify-center items-center" id="about">
-      {/* Children inherit the hidden/visible state, so all three animate together */}
+      {/* Children inherit the animation state, so text and certificates appear together */}
       <motion.div
         className="grid lg:grid-cols-2 sm:gap-y-8 mt-26 mb-16 md:mb-24 lg:max-w-4xl xl:max-w-5xl 2xl:max-w-6xl"
         initial="hidden"
@@ -52,9 +51,9 @@ export default function About() {
         <motion.div className="my-auto bg-wh" variants={textVariants}>
           <Header text="O mnie" />
           <p className="text-justify font-light">
-            Nazywam się <span className="font-semibold">Wieńczysława Śliwińska</span> i&nbsp;od wielu lat specjalizuję się w&nbsp;kompleksowej obsłudze księgowej firm - niezależnie od ich branży czy formy działalności. Posiadam <span className="font-semibold">certyfikat księgowy Ministerstwa Finansów</span> (nr 43037/2010), dyplom Akademii Ekonomicznej w&nbsp;Katowicach oraz ponad 20&nbsp;lat doświadczenia na stanowisku Głównej Księgowej. Jestem członkiem założycielem <span className="font-semibold">Krajowej Izby Biur Rachunkowych</span> oraz członkiem <span className="font-semibold">Stowarzyszenia Księgowych w&nbsp;Polsce</span>, oddział w&nbsp;Katowicach. Regularnie poszerzam wiedzę, uczestnicząc w&nbsp;specjalistycznych szkoleniach i&nbsp;na bieżąco śledząc zmiany w&nbsp;przepisach.
+            Nazywam się <span className="font-semibold">Wieńczysława Śliwińska</span> i&nbsp;od wielu lat specjalizuję się w&nbsp;kompleksowej obsłudze księgowej firm - niezależnie od ich branży czy formy działalności. Posiadam <span className="font-semibold">certyfikat księgowy Ministerstwa Finansów</span> (nr 43037/2010), dyplom Akademii Ekonomicznej w&nbsp;Katowicach oraz wieloletnie doświadczenie na stanowisku Głównej Księgowej. Jestem członkiem założycielem <span className="font-semibold">Krajowej Izby Biur Rachunkowych</span> oraz członkiem <span className="font-semibold">Stowarzyszenia Księgowych w&nbsp;Polsce</span>, oddział w&nbsp;Katowicach. Regularnie poszerzam wiedzę, uczestnicząc w&nbsp;specjalistycznych szkoleniach i&nbsp;na bieżąco śledząc zmiany w&nbsp;przepisach.
             <br /><br />
-            Od {years}&nbsp;lat prowadzę <span className="font-semibold">Biuro Rachunkowe „Podatnik”</span> w&nbsp;Chorzowie, gdzie z&nbsp;pełnym zaangażowaniem wspieram przedsiębiorców w&nbsp;bezpiecznym, zgodnym z&nbsp;przepisami i&nbsp;efektywnym prowadzeniu ich finansów. Księgowość to dla mnie nie tylko zawód, ale także pasja i&nbsp;realny sposób, by pomagać firmom rosnąć, podejmować świadome decyzje i&nbsp;działać spokojnie w&nbsp;dynamicznie zmieniającym się otoczeniu prawnym. Moim priorytetem jest odciążenie klientów z&nbsp;obowiązków księgowych, aby mogli skupić się na tym, co najważniejsze — rozwoju swojej działalności.
+            Od 2010&nbsp;roku prowadzę <span className="font-semibold">Biuro Rachunkowe „Podatnik”</span> w&nbsp;Chorzowie, gdzie z&nbsp;pełnym zaangażowaniem wspieram przedsiębiorców w&nbsp;bezpiecznym, zgodnym z&nbsp;przepisami i&nbsp;efektywnym prowadzeniu ich finansów. Księgowość to dla mnie nie tylko zawód, ale także pasja i&nbsp;realny sposób, by pomagać firmom rosnąć, podejmować świadome decyzje i&nbsp;działać spokojnie w&nbsp;dynamicznie zmieniającym się otoczeniu prawnym. Moim priorytetem jest odciążenie klientów z&nbsp;obowiązków księgowych, aby mogli skupić się na tym, co najważniejsze — rozwoju swojej działalności.
             <br /><br />
             Zapraszam do współpracy firmy poszukujące solidnego wsparcia księgowego opartego na profesjonalizmie i&nbsp;zaangażowaniu.
           </p>
