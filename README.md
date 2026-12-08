@@ -2,7 +2,7 @@
 
 **[podatnik-chorzow.pl](https://podatnik-chorzow.pl)**
 
-![Screenshot of the website landing section](screen.jpg)
+![Screenshot of the website landing section](public/opengraph-image.jpg)
 
 ## About the project
 
